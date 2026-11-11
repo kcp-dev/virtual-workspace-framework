@@ -10,7 +10,7 @@ require (
 	github.com/kcp-dev/apimachinery/v2 v2.33.3-0.20261028133859-2f2114efcdf6
 	github.com/kcp-dev/client-go v0.28.1-0.20261029093446-53d4d08e390f
 	github.com/kcp-dev/logicalcluster/v3 v3.0.5
-	github.com/kcp-dev/sdk v0.0.0-20261103102357-ae9e1678fd4b
+	github.com/kcp-dev/sdk v0.0.0-20261105082615-7515771e3afa
 	github.com/spf13/pflag v1.0.10
 	github.com/stretchr/testify v1.11.1
 	k8s.io/api v0.37.0
@@ -186,6 +186,6 @@ replace (
 )
 
 replace (
-	github.com/kcp-dev/apimachinery/v2 => github.com/kcp-dev/apimachinery/v2 v2.0.0-20261030211804-fdca4391d570
-	github.com/kcp-dev/client-go => github.com/kcp-dev/client-go v0.0.0-20261103142253-8b269f688ffe
+	github.com/kcp-dev/apimachinery/v2 => github.com/kcp-dev/apimachinery/v2 v2.0.0-20261030114925-f4732ca5089f
+	github.com/kcp-dev/client-go => github.com/kcp-dev/client-go v0.0.0-20261201112630-550450b5bc41
 )
