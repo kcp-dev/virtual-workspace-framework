@@ -10,7 +10,7 @@ require (
 	github.com/kcp-dev/apimachinery/v2 v2.33.3-0.20261028133859-2f2114efcdf6
 	github.com/kcp-dev/client-go v0.28.1-0.20261029093446-53d4d08e390f
 	github.com/kcp-dev/logicalcluster/v3 v3.0.5
-	github.com/kcp-dev/sdk v0.0.0-20261117002211-03f11f6c00aa
+	github.com/kcp-dev/sdk v0.0.0-20261215120210-5012f9f2d853
 	github.com/spf13/pflag v1.0.10
 	github.com/stretchr/testify v1.11.1
 	k8s.io/api v0.37.0
